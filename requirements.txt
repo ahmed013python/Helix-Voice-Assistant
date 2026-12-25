@@ -1,0 +1,6 @@
+speech_recognition
+pyaudio
+pyttsx3
+webbrowser
+thinker
+python>=3.13
